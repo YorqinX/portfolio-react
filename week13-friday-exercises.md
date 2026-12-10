@@ -1,4 +1,4 @@
-# Week 13: React Router practice exercises
+# Week 13 (Friday class): React Router practice exercises
 
 ## Exercise 1
 **What does `<Link to="/profile">` do differently from `<a href="/profile">` in a React SPA?**
