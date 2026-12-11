@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/portfolio-react/course-catalog/static/css/main.ec0fb3b5.css",
+    "main.js": "/portfolio-react/course-catalog/static/js/main.07d9e869.js",
+    "index.html": "/portfolio-react/course-catalog/index.html",
+    "main.ec0fb3b5.css.map": "/portfolio-react/course-catalog/static/css/main.ec0fb3b5.css.map",
+    "main.07d9e869.js.map": "/portfolio-react/course-catalog/static/js/main.07d9e869.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ec0fb3b5.css",
+    "static/js/main.07d9e869.js"
+  ]
+}
